@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: spring-vault-config-exmple
+  cloud:
+    vault:
+      uri: http://127.0.0.1:8200      
+      kv:
+        enabled: true
+        backend-version: 1
+      token: 00000000-0000-0000-0000-000000000000
+      scheme: http
